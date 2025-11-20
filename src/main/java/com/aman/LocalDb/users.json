@@ -1,0 +1,29 @@
+[
+  {
+    "userId": "12345",
+    "name": "Aman Nagpal",
+    "hashedPassword": "abc12345",
+    "ticketsBooked": [
+      {
+        "source": "Bangalore",
+        "destination": "Delhi",
+        "date_of_travel": "2023-12-08T18:30:002",
+        "train": {
+          "train_id": "bacs",
+          "train_no": 12345,
+          "seats": [
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0]
+          ],
+          "stations": {
+            "Bangalore": "13:50:00",
+            "Jaiput": "13:50:00",
+            "Delhi": "13:50:00"
+          }
+        }
+      }
+    ]
+  }
+]
